@@ -11,7 +11,7 @@ global = {
   \key g \major
   \numericTimeSignature
   \time 12/8
-  \tempo 4=70
+  \tempo 4=90
 }
 
 scoreAAltoRecorder = \fixed c' {
@@ -34,9 +34,12 @@ scoreALute = \fixed c {
   % Music follows here.
   \partial 8
   d'8 |
-  \repeat unfold 2 {a'8 d' d'} \repeat unfold 2 {b' d' d'} |
-  \repeat unfold 2 {cis''8 d' d'} \repeat unfold 2 {d'' d' d'} |
-  e''8[ d'' b'\2] b'[ cis'' g'\2]
+  \repeat unfold 2 {g'8 d' d'} \repeat unfold 2 {a' d' d'} |
+  \repeat unfold 2 {b'8 d' d'} \repeat unfold 2 {c'' d' d'} |
+  d''8[ c'' b'\2] a'[ b' g'\2] fis'\2[ g'\2 a'] d'[ e' c'] |
+  b,8\6[ d' b'] g'[ f' g'] e'[ d' e'] c'4 e'8 |
+  
+  e'8[ a\3 e'] a'[ e' a'] fis'\2[ e' fis'\2] d'4\2 fis'8 |
 }
 
 scoreAAltoRecorderPart = \new Staff \with {
@@ -45,17 +48,19 @@ scoreAAltoRecorderPart = \new Staff \with {
 } \scoreAAltoRecorder
 
 scoreALutePart = \new Staff \with {
-  midiInstrument = "acoustic guitar (nylon)"
+  %midiInstrument = "acoustic guitar (nylon)"
+  midiInstrument = "oboe"
   instrumentName = "Lute"
 } \scoreALute
 
 tabALutePart = \new TabStaff \with {
   instrumentName = "Lute"
-  stringTunings = \stringTuning <g, c f a d' g'>
-  %stringTunings = \stringTuning <a, d f a d' f'>
+  %stringTunings = \stringTuning <g, c f a d' g'>
+  stringTunings = \stringTuning <a, d f a d' f'>
   tablatureFormat = #fret-letter-tablature-format
   %additionalBassStrings = \stringTuning <c, d, e, fis, g,>
   fretLabels = #'("a" "b" "r" "d" "e" "f" "g" "h" "i" "k")
+  midiInstrument = "oboe"
 } {\scoreALute}
 
 \book {

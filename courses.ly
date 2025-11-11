@@ -34,7 +34,7 @@ courseB = \fixed c {
   s4 s4 s4 |
   s8 e'8 s8 s8 s8 s8 |
   e'8 s8 s8 e'8 s8 s8 |
-  s8 e'8 s8 e'8 f'8 s8 |
+  s8 e'8 s8 e'8 s8 s8 |
   e'8 s8 s8 e'8 s8 s8 |
   s8 s8 s8 s8 s8 s8 |
   s8 s8 s8 s8 s8 s8 |

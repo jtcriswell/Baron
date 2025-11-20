@@ -24,12 +24,12 @@ courseA = \fixed c {
 
 courseB = \fixed c {
   s4 |
-  d'8 e'8 s8 s8 d'8 d'8 |
+  d'8 e'8 s8 s8 s8 s8 |
   s8 e'8 d'4 s4 |
   d'8 e'8 s8 s8 s8 s8 |
   s4 e'8 d'8 s4 |
-  s4 s8 s8 g'8 s8 |
-  e'8 f'8 s8 e'8 f'8 s8 |
+  s4 s8 s8 g'8\2 s8 |
+  e'8 f'8\2 s8 e'8 f'8\2 s8 |
   s4 s8 s8 s8 s8 |
   s4 s4 s4 |
   s8 e'8 s8 s8 s8 s8 |
@@ -39,10 +39,10 @@ courseB = \fixed c {
   s8 s8 s8 s8 s8 s8 |
   s8 s8 s8 s8 s8 s8 |
   s8 s8 s8 s8 s8 s8 |
-  a'8 s8 e'8 s8 e'8 s8 |
+  a'8\2 s8 e'8 s8 e'8 s8 |
   d'8 s8 e'8 s8 e'8 s8 |
   s4 s4 e'4 |
-  f'2 s4 |
+  f'2\2 s4 |
 
 }
 
@@ -86,7 +86,7 @@ courseD = \fixed c {
   s8 s8 s8 s8 s8 s8 |
   s8 s8 s8 s8 s8 s8 |
   s8 s8 s8 s8 s8 s8 |
-  s8 c'8 s8 c'8 s8 c'8 |
+  s8 c'8\4 s8 c'8\4 s8 c'8\4 |
   s8 s8 s8 s8 s8 s8 |
   s8 s8 s8 s8 s8 s8 |
   s4 s4 s4 |

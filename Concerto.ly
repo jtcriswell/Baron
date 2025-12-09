@@ -58,12 +58,15 @@ scoreALutePart = \new Staff \with {
   midiInstrument = "acoustic guitar (nylon)"
   %midiInstrument = "oboe"
   instrumentName = "Lute"
-} {\clef "treble" \key f \major << \courseA \\ \courseB >>}
+  printPartCombineTexts = ##f
+  \partCombineChords
+} {\clef "treble" \key f \major \partial 4 \partCombine \courseA \courseB}
 
 scoreALuteBassPart = \new Staff \with {
   midiInstrument = "acoustic guitar (nylon)"
   %midiInstrument = "oboe"
   instrumentName = "Lute"
+  printPartCombineTexts = ##f
 } {\clef "bass" \key f \major << \courseC \\ \courseD \\ \courseE \\ \courseF \\ \bass >>}
 
 tabALutePart = \new TabStaff \with {
@@ -76,12 +79,20 @@ tabALutePart = \new TabStaff \with {
   midiInstrument = "oboe"
 } << \courseA \\ \courseB \\ \courseC \\ \courseD \\ \courseE \\ \courseF \\ \bass >>
 
+tabRhythmPart = \new RhythmicStaff \with {
+  \magnifyStaff #5/7
+  \remove Staff_symbol_engraver
+  \remove Time_signature_engraver
+  \override Stem.neutral-direction = #down
+} \rhythm
+
 \book {
   \score {
     <<
       \scoreAAltoRecorderPart
-      \scoreALutePart
-      \scoreALuteBassPart
+      %\scoreALutePart
+      %\scoreALuteBassPart
+      \tabRhythmPart
       \tabALutePart
     >>
     \layout { }

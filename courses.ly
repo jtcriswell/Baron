@@ -1,3 +1,27 @@
+rhythm = \fixed c {
+  c4 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c4 c4 |
+  c8 c8 c8 c8 c8 c8 |
+  c4 c8 c8 c4 |
+  c4 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c4 c8 c8 c8 c8 |
+  c4 c4 c4 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c8 c8 c8 c8 c8 c8 |
+  c4 c4 c4 |
+  c2 c4 |
+
+}
+
 courseA = \fixed c {
   s4 |
   s8 s8 f'8 g'8 a'8 g'8 |

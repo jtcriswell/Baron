@@ -54,13 +54,16 @@ scoreAAltoRecorderPart = \new Staff \with {
   midiInstrument = "recorder"
 } \scoreAAltoRecorder
 
+courseAWithRests = #(music-map skip->rest courseA)
+courseBWithRests = #(music-map skip->rest courseB)
+
 scoreALutePart = \new Staff \with {
   midiInstrument = "acoustic guitar (nylon)"
   %midiInstrument = "oboe"
   instrumentName = "Lute"
   printPartCombineTexts = ##f
-  \partCombineChords
-} {\clef "treble" \key f \major \partial 4 \partCombine \courseA \courseB}
+  %\partCombineChords
+} {\clef "treble" \key f \major \partial 4 \partCombine \courseAWithRests \courseBWithRests}
 
 scoreALuteBassPart = \new Staff \with {
   midiInstrument = "acoustic guitar (nylon)"
@@ -76,7 +79,7 @@ tabALutePart = \new TabStaff \with {
   tablatureFormat = #fret-letter-tablature-format
   additionalBassStrings = \stringTuning <c, d, e, f, g,>
   fretLabels = #'("a" "b" "r" "d" "e" "f" "g" "h" "i" "k")
-  midiInstrument = "oboe"
+  midiInstrument = "acoustic guitar (nylon)"
 } << \courseA \\ \courseB \\ \courseC \\ \courseD \\ \courseE \\ \courseF \\ \bass >>
 
 tabRhythmPart = \new RhythmicStaff \with {
@@ -87,15 +90,27 @@ tabRhythmPart = \new RhythmicStaff \with {
 } \rhythm
 
 \book {
-  \score {
-    <<
-      \scoreAAltoRecorderPart
-      %\scoreALutePart
-      %\scoreALuteBassPart
-      \tabRhythmPart
-      \tabALutePart
-    >>
-    \layout { }
-    \midi { }
+  \bookpart {
+    \score {
+      <<
+        \scoreAAltoRecorderPart
+        \tabRhythmPart
+        \tabALutePart
+      >>
+      \layout { }
+      \midi { }
+    }
+  }
+  
+  \bookpart {
+    \score {
+      <<
+        \scoreAAltoRecorderPart
+        \scoreALutePart
+        %\scoreALuteBassPart
+      >>
+      \layout { }
+      \midi { }
+    }
   }
 }
